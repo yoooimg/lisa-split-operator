@@ -1,0 +1,13 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.iml
+
+# VS Code extensions (Copilot modernize, Metals)
+.github/modernize/
+.metals/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
